@@ -1,1 +1,3 @@
-pip install requests
+google.com
+github.com
+nonexistent-site-12345.com
